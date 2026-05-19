@@ -3,7 +3,7 @@
 ***
 
 ## Arquitetura
-* Diagramas
+* [Diagramas](Diagramas)
 * RFC
 
 ***
